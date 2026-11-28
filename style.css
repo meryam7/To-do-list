@@ -1,0 +1,90 @@
+body { font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; background: #eef1f5; }
+
+
+.container {
+max-width: 500px;
+margin: 50px auto;
+background: #c3b7da;
+padding: 40px;
+border-radius: 30px;
+box-shadow: 0 8px 10px #403a46;
+}
+form { 
+    display: flex; 
+    gap: 5px; 
+    margin: 1px 0; 
+}
+
+input,
+select,
+button {
+  padding: 7px;
+}
+#nom {
+  flex: 1;
+}
+
+#cout {
+  width: 70px;
+}
+button {
+  cursor: pointer;
+}
+li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+li span.nom {
+  flex: 1;
+}
+
+.fait {
+  text-decoration: line-through;
+  color: gray;
+}
+.badge {
+  padding: 2px 8px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.Courses {
+  background: #e67e22;
+}
+
+.Maison {
+  background: #27ae60;
+}
+
+.Études {
+  background: #2980b9;
+}
+
+.Loisirs {
+  background: #8e44ad;
+}
+
+/* ========== Totaux ========== */
+.totaux {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.depasse {
+  color: rgb(206, 49, 49);
+}
+@media (max-width: 500px) {
+  form {
+    flex-direction: column;
+  }
+
+  #cout {
+    width: auto;
+  }
+}

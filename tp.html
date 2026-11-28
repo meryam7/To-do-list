@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Budget</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>To-Do & Budget</h1>
+    <label>Budget max (DT) : <input type="number" id="max" value="200"></label>
+<form id="form">
+    <input type="text" id="nom" placeholder="Tâche">
+    <select id="cat">
+    <option>Courses</option>
+    <option>Études</option>
+    <option>Maison</option>
+    <option>Loisirs</option>
+</select>
+
+<input type="number" id="cout" placeholder="Coût">
+<button>Ajouter</button>
+</form>
+<ul id="liste"></ul>
+<div class="totaux">
+<p>Total : <b id="total">0</b> DT</p>
+<p>Dépensé : <b id="depense">0</b> DT</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
